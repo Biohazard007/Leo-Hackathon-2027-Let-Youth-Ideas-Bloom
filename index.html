@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leo Hackathon 2027</title>
-<meta name="claude:search" content="Single-page event website for Leo Hackathon 2027, a 48-hour student hackathon organised by Leo District Council 325 D in Kathmandu. Visitors read the dates, venue, schedule, prizes, judging criteria, rules and FAQ, and find the registration call to action. Bold poster style with a giant binary-filled 48, paper and near-black bands, magenta and orange accents.">
+<meta name="claude:search" content="Single-page event website for Leo Hackathon 2027, a 48-hour student hackathon organised by Leo District Council 325 D in Kathmandu. Visitors read the dates, venue, schedule, prizes, judging criteria, rules and FAQ, and find the registration call to action. Bold poster style with a photo of students coding, paper and near-black bands, magenta and orange accents.">
 <meta name="description" content="Leo Hackathon 2027: Let Youth Ideas Bloom. A 48-hour hackathon for students, 9 to 11 January 2027 at Nami College Hall, Kathmandu. Organised by Leo District Council 325 D.">
 <meta property="og:title" content="Leo Hackathon 2027 · Let Youth Ideas Bloom">
 <meta property="og:description" content="48 hours. 15 teams. One theme, revealed on the day. 9 to 11 January 2027, Nami College Hall, Kathmandu.">
@@ -62,11 +62,11 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .facts span{display:flex;gap:8px;align-items:baseline}
 .facts b{color:var(--mag);font-weight:700}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.big48{display:flex;align-items:flex-end;gap:clamp(10px,1.5vw,20px)}
-.big48 svg{flex:1 1 0;width:0;height:auto;filter:drop-shadow(0 18px 40px rgba(194,24,91,.25))}
-.big48 .hrs{flex:none;padding-bottom:4%;font:clamp(36px,4.6vw,72px)/.86 var(--d)}
-.big48 .hrs small{display:block;margin-top:10px;font:600 clamp(12px,1.3vw,15px)/1.5 var(--m);letter-spacing:.1em;color:var(--grey)}
-@media(max-width:820px){.hero .grid{grid-template-columns:1fr}.big48{max-width:520px}}
+.photo{position:relative;margin:0}
+.photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;border:2px solid var(--ink);box-shadow:12px 12px 0 var(--mag)}
+.photo figcaption{position:absolute;left:-14px;bottom:28px;background:var(--ink);color:#fff;padding:12px 16px;border-radius:12px;font:600 14px/1.3 var(--m)}
+.photo figcaption b{color:var(--org)}
+@media(max-width:820px){.hero .grid{grid-template-columns:1fr}.photo{max-width:520px}.photo figcaption{left:12px}}
 
 /* marquee */
 .marquee{overflow:hidden;background:var(--ink);color:#fff;border-block:1.5px solid var(--ink);margin-top:clamp(40px,6vw,72px)}
@@ -231,16 +231,10 @@ footer .base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,
         <a class="btn" href="#schedule">See the 48 hours</a>
       </div>
     </div>
-    <div class="big48" aria-hidden="true">
-      <svg viewBox="0 0 700 540">
-        <defs>
-          <clipPath id="c48"><text x="0" y="520" font-family="Anton, Impact, sans-serif" font-size="660" letter-spacing="-8">48</text></clipPath>
-          <linearGradient id="g48" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0357A"/><stop offset=".55" stop-color="#A3134B"/><stop offset="1" stop-color="#FF3300"/></linearGradient>
-        </defs>
-        <g clip-path="url(#c48)"><rect width="700" height="540" fill="#7A0F38"/><text id="bits" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="url(#g48)"></text></g>
-      </svg>
-      <div class="hrs">HRS<br>OF<br>BUILD<small>SAT 9 → MON 11 JAN</small></div>
-    </div>
+    <figure class="photo">
+      <img src="assets/hero-students.jpg" alt="Students coding on their laptops during a workshop" width="1600" height="1204">
+      <figcaption><b>48 hrs</b> · Sat 9 → Mon 11 Jan</figcaption>
+    </figure>
   </div>
   <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 </header>
@@ -410,14 +404,6 @@ footer .base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,
 <script>
 {
 const $ = id => document.getElementById(id);
-
-// binary fill for the big 48 (deterministic)
-let s = 2027; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
-const NS = 'http://www.w3.org/2000/svg', bits = $('bits');
-for (let y = 14; y < 560; y += 15) {
-  const t = document.createElementNS(NS, 'tspan'); t.setAttribute('x', 0); t.setAttribute('y', y);
-  t.textContent = Array.from({length: 92}, () => r() < .5 ? '0' : '1').join(''); bits.appendChild(t);
-}
 
 // marquee (content doubled for a seamless loop)
 const mqText = ['9–11 Jan 2027', 'Nami College Hall', 'Kathmandu', '48 hours', 'Let youth ideas bloom'].map(x => `${x}<i>✦</i>`).join('');
