@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leo Hackathon 2027</title>
-<meta name="claude:search" content="Single-page event website for Leo Hackathon 2027, a 48-hour student hackathon on social impact organised by Leo District Council 325 D in Kathmandu. Visitors read the dates, venue, schedule, prizes, judging criteria, rules and FAQ, and find the registration call to action. Bold poster style with a giant binary-filled 48, paper and near-black bands, magenta and orange accents.">
-<meta name="description" content="Leo Hackathon 2027: Let Youth Ideas Bloom. A 48-hour social impact hackathon for students, 9 to 11 January 2027 at Nami College Hall, Kathmandu. Organised by Leo District Council 325 D.">
+<meta name="claude:search" content="Single-page event website for Leo Hackathon 2027, a 48-hour student hackathon organised by Leo District Council 325 D in Kathmandu. Visitors read the dates, venue, schedule, prizes, judging criteria, rules and FAQ, and find the registration call to action. Bold poster style with a giant binary-filled 48, paper and near-black bands, magenta and orange accents.">
+<meta name="description" content="Leo Hackathon 2027: Let Youth Ideas Bloom. A 48-hour hackathon for students, 9 to 11 January 2027 at Nami College Hall, Kathmandu. Organised by Leo District Council 325 D.">
 <meta property="og:title" content="Leo Hackathon 2027 · Let Youth Ideas Bloom">
-<meta property="og:description" content="48 hours. 15 teams. One theme: social impact. 9 to 11 January 2027, Nami College Hall, Kathmandu.">
+<meta property="og:description" content="48 hours. 15 teams. One theme, revealed on the day. 9 to 11 January 2027, Nami College Hall, Kathmandu.">
 <meta property="og:image" content="assets/og.png">
 <meta name="theme-color" content="#0B0B0B">
 <link rel="icon" href="assets/favicon.png">
@@ -21,7 +21,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{margin:0;font-weight:400}
 h2{font:clamp(44px,7vw,96px)/.92 var(--d);letter-spacing:.5px;text-transform:uppercase}
@@ -55,7 +55,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 /* hero */
 .hero{position:relative;padding:clamp(40px,6vw,72px) 0 0;background:radial-gradient(rgba(0,0,0,.12) 1.2px,transparent 1.4px) 0 0/26px 26px,var(--paper)}
 .hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero .logo{width:min(560px,100%)}
+.hero .logo{width:min(240px,60%)}
 .hero h1{margin-top:clamp(22px,3vw,36px);font:600 clamp(28px,3.4vw,44px)/1.08 "Space Grotesk",sans-serif;letter-spacing:-.5px;max-width:17ch}
 .hero .lede{margin-top:18px;max-width:52ch;color:#2b2830}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font:600 15px/1.3 var(--m)}
@@ -187,7 +187,7 @@ details p{padding:0 0 22px;color:#E6DCE2;max-width:62ch}
 /* footer */
 footer{background:var(--night);color:#fff;padding:64px 0 36px}
 footer .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
-footer .logo{width:min(360px,100%)}
+footer .logo{width:min(160px,60%)}
 footer h4{margin:0 0 12px;font:600 13px/1.4 var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--mag-hi)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer a{text-decoration:none;color:#E6DCE2}
@@ -221,11 +221,10 @@ footer .base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,
     <div>
       <img class="logo" src="assets/logo.png" alt="Leo Hackathon 2027 · Let youth ideas bloom" width="900" height="284">
       <h1>48 hours to build something your community actually needs.</h1>
-      <p class="lede">Leo District Council 325 D brings students from across the valley together to team up, code and pitch tech solutions to real social problems, with mentors beside you the whole way.</p>
+      <p class="lede">Leo District Council 325 D brings students from across the valley together to team up, code and pitch tech solutions to real problems, with mentors beside you the whole way.</p>
       <div class="facts">
         <span><b>DATE</b>9–11 Jan 2027</span>
         <span><b>VENUE</b>Nami College Hall, Kathmandu</span>
-        <span><b>THEME</b>Social impact</span>
       </div>
       <div class="cta">
         <a class="btn pri" href="#register">Registration opens soon →</a>
@@ -254,7 +253,7 @@ footer .base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,
         <p class="tag">About the hackathon</p>
         <h2 style="margin-top:14px">Ideas in. Working prototypes out.</h2>
       </div>
-      <p>Leo Hackathon is a 48-hour, in-person build sprint for students. Teams pick a local problem under the theme of social impact, build a working prototype from scratch, and pitch it live to a judging panel. Meals, a place to sleep and mentors from Nepal's tech industry are all part of the weekend.</p>
+      <p>Leo Hackathon is a 48-hour, in-person build sprint for students. Teams get a theme revealed at the opening ceremony, build a working prototype from scratch, and pitch it live to a judging panel. Meals, a place to sleep and mentors from Nepal's tech industry are all part of the weekend.</p>
     </div>
 
     <div class="count" role="timer" aria-live="off" aria-label="Countdown to hacking">
@@ -388,7 +387,6 @@ footer .base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,
           <li>9–11 January 2027</li>
           <li>Nami College Hall, Kathmandu</li>
           <li>48 hours · in person</li>
-          <li>Theme: social impact</li>
         </ul>
       </div>
       <div>
@@ -422,7 +420,7 @@ for (let y = 14; y < 560; y += 15) {
 }
 
 // marquee (content doubled for a seamless loop)
-const mqText = ['9–11 Jan 2027', 'Nami College Hall', 'Kathmandu', '48 hours', 'Social impact', 'Let youth ideas bloom'].map(x => `${x}<i>✦</i>`).join('');
+const mqText = ['9–11 Jan 2027', 'Nami College Hall', 'Kathmandu', '48 hours', 'Let youth ideas bloom'].map(x => `${x}<i>✦</i>`).join('');
 $('mq').innerHTML = `<span>${mqText}</span><span>${mqText}</span>`;
 
 // countdown to doors open: 9 Jan 2027, 4:00 PM Nepal time (UTC+5:45)
@@ -503,7 +501,7 @@ const faq = [
   ['How much does it cost?', 'Fee details will be announced when registration opens. Meals, overnight stay and swag are provided during the event.'],
   ['Do I need a team?', 'Teams have up to 4 members. If you don\'t have one, register solo and find teammates at the team formation mixer on Saturday evening.'],
   ['I\'m a beginner. Can I join?', 'Yes. Participants range from beginners to experienced builders, and mentors work with every team on ideas, code and design.'],
-  ['What should I build?', 'Anything that tackles a real social problem. The full theme brief is revealed at the opening ceremony.'],
+  ['What should I build?', 'The theme is kept secret until the opening ceremony on Saturday evening. Come with an open mind and a team ready to build.'],
   ['What should I bring?', 'Your laptop, charger, any hardware you plan to use, toiletries and a change of clothes. Food, a sleeping bag, Wi-Fi and power are provided.'],
   ['How do we submit?', 'Code freezes at 11:00 AM on Monday 11 January. Teams submit their repository, then pitch live: 3 minutes plus 2 minutes of Q&A.'],
   ['How do I get updates?', 'Watch this page and follow Leo District Council 325 D. Registered participants also join the event Discord for announcements and mentor requests.']
